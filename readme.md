@@ -2,7 +2,7 @@
 
 This repository contains a Python application (`app.py`) that automatically retrieves all API definitions from a **Swagger API Hub organization** and converts them into **Postman collections**.
 
-The process works by using the **SwaggerHub API** to list, download, and convert all OpenAPI/Swagger specifications within your organization into Postman-compatible JSON files.
+The process works by using the **SwaggerHub API** to list, download, and **postmanlabs CLI*** convert all OpenAPI/Swagger specifications within your organization into Postman-compatible JSON files.
 
 ---
 
